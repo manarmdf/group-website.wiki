@@ -71,10 +71,15 @@ Reflection and Adjustment: Users can review past progress, make adjustments, and
 
 User Engagement: Encouraging consistent interaction with their goals fosters a sense of achievement and motivation.
 
-SOME SCREEN SHOTS FOR THE WEB
+SOME SCREENSHOTS FOR THE WEB
+this is the home page
+![](https://github.com/manarmdf/group-website/blob/main/WhatsApp%20Image%202025-02-01%20at%208.40.57%20PM%20(1).jpeg)
+and here when the user click on "my goals" 
 
+https://github.com/manarmdf/group-website/blob/main/WhatsApp%20Image%202025-02-01%20at%208.40.57%20PM.jpeg
 
-
+and here when the user click on "my vision borad"
+https://github.com/manarmdf/group-website/blob/main/WhatsApp%20Image%202025-02-01%20at%208.40.56%20PM.jpeg
 Future Work
 * User authentication (login/signup)
 * Dark mode or Ul improvements
@@ -84,6 +89,9 @@ Future Work
 * MongoDB - MongoDB Documentation
 * Bootstrap - Bootstrap Documentation
 * EJS (Embedded JavaScript) - EJS
+
+
+TEAM MEMBERS: Renad alateeq ,Sara Abduallh Moubrad,Manar mansour almudayfir
 
 
 
